@@ -1,0 +1,5 @@
+# Build outputs: VB6 makes the EXE, make_res.py makes the .res
+*.exe
+*.res
+# VB6 IDE state
+*.vbw
